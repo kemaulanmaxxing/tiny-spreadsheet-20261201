@@ -1,4 +1,4 @@
-let q=require
+q=require
 r=q('fs')
 eval(''+q('zlib')
 .brotliDecompressSync(

